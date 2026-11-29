@@ -1,0 +1,6 @@
+{
+  "name": "SuaraPublik",
+  "description": "Aplikasi pengaduan dan aspirasi masyarakat kepada instansi secara transparan, cepat, dan terpercaya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
